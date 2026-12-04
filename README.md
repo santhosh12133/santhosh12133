@@ -4,7 +4,7 @@
 
 <br />
 
-<a href="https://santhosh12133.github.io/Personal-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-cc0000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://santhoshkumarn.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-cc0000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/santhosh-kumar-n-4b4b84310"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:santhoshkumar13012001@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/santhosh12133/my-resume"><img src="https://img.shields.io/badge/Resume-View-181717?style=for-the-badge&logo=github&logoColor=white" alt="Resume" /></a>
@@ -138,7 +138,7 @@ I'm an **MCA graduate (2026)** who builds software that solves concrete problems
 <div align="center">
 
 <a href="https://github.com/santhosh12133?tab=repositories"><img src="https://img.shields.io/badge/See%20all%20repositories-→-cc0000?style=flat-square" alt="See all repositories" /></a>
-<a href="https://santhosh12133.github.io/Personal-portfolio/#projects"><img src="https://img.shields.io/badge/Project%20architecture%20diagrams-→-181717?style=flat-square" alt="Project architecture diagrams" /></a>
+<a href="https://santhoshkumarn.vercel.app/#work"><img src="https://img.shields.io/badge/Project%20architecture%20diagrams-→-181717?style=flat-square" alt="Project architecture diagrams" /></a>
 
 </div>
 
@@ -204,7 +204,7 @@ I'm an **MCA graduate (2026)** who builds software that solves concrete problems
 
 I'm actively looking for **Software Engineering and AI Engineering** roles. If you're building something interesting, I'd like to hear about it.
 
-- 🌐 **Portfolio:** [santhosh12133.github.io/Personal-portfolio](https://santhosh12133.github.io/Personal-portfolio/)
+- 🌐 **Portfolio:** [santhoshkumarn.vercel.app](https://santhoshkumarn.vercel.app/)
 - 💼 **LinkedIn:** [santhosh-kumar-n](https://www.linkedin.com/in/santhosh-kumar-n-4b4b84310)
 - 📧 **Email:** [santhoshkumar13012001@gmail.com](mailto:santhoshkumar13012001@gmail.com)
 - 📄 **Resume:** [github.com/santhosh12133/my-resume](https://github.com/santhosh12133/my-resume)
